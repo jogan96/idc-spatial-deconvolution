@@ -1,0 +1,6 @@
+raw_data/
+output/*.rds
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron

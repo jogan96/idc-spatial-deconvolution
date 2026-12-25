@@ -1,0 +1,206 @@
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United Kingdom.utf8 
+[2] LC_CTYPE=English_United Kingdom.utf8   
+[3] LC_MONETARY=English_United Kingdom.utf8
+[4] LC_NUMERIC=C                           
+[5] LC_TIME=English_United Kingdom.utf8    
+
+time zone: Europe/London
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices
+[5] utils     datasets  methods   base     
+
+other attached packages:
+ [1] future_1.80.0              
+ [2] ggrepel_0.9.8              
+ [3] org.Hs.eg.db_3.23.1        
+ [4] AnnotationDbi_1.74.0       
+ [5] enrichplot_1.32.1          
+ [6] clusterProfiler_4.20.2     
+ [7] RColorBrewer_1.1-3         
+ [8] celldex_1.22.0             
+ [9] SingleR_2.14.2             
+[10] SummarizedExperiment_1.42.0
+[11] Biobase_2.72.0             
+[12] GenomicRanges_1.64.0       
+[13] Seqinfo_1.2.0              
+[14] IRanges_2.46.0             
+[15] S4Vectors_0.50.3           
+[16] BiocGenerics_0.58.1        
+[17] generics_0.1.4             
+[18] MatrixGenerics_1.24.0      
+[19] matrixStats_1.5.0          
+[20] patchwork_1.3.2            
+[21] ggplot2_4.0.5              
+[22] dplyr_1.2.1                
+[23] spacexr_2.2.1              
+[24] Seurat_6.0.1               
+[25] SeuratObject_5.4.0         
+[26] sp_2.2-4                   
+
+loaded via a namespace (and not attached):
+  [1] RcppAnnoy_0.0.23         
+  [2] splines_4.6.1            
+  [3] ggplotify_0.1.4          
+  [4] filelock_1.0.3           
+  [5] tibble_3.3.1             
+  [6] polyclip_1.10-7          
+  [7] enrichit_0.2.6           
+  [8] fastDummies_1.7.6        
+  [9] lifecycle_1.0.5          
+ [10] httr2_1.3.0              
+ [11] doParallel_1.0.17        
+ [12] hdf5r_1.3.16             
+ [13] globals_0.20.0           
+ [14] processx_3.9.0           
+ [15] lattice_0.22-9           
+ [16] MASS_7.3-65              
+ [17] alabaster.base_1.12.1    
+ [18] magrittr_2.0.5           
+ [19] limma_3.68.5             
+ [20] yaml_2.3.12              
+ [21] remotes_2.5.0            
+ [22] otel_0.2.0               
+ [23] ggtangle_0.1.4           
+ [24] glmGamPoi_1.24.0         
+ [25] sctransform_0.4.3        
+ [26] spam_2.11-4              
+ [27] cowplot_1.2.0            
+ [28] pbapply_1.7-5            
+ [29] DBI_1.3.0                
+ [30] abind_1.4-8              
+ [31] quadprog_1.5-8           
+ [32] Rtsne_0.17               
+ [33] purrr_1.2.2              
+ [34] yulab.utils_0.2.5        
+ [35] tweenr_2.0.3             
+ [36] rappdirs_0.3.4           
+ [37] aisdk_1.4.12             
+ [38] gdtools_0.5.1            
+ [39] irlba_2.4.1              
+ [40] listenv_1.1.0            
+ [41] tidytree_0.4.8           
+ [42] RSpectra_0.16-2          
+ [43] parallelly_1.48.0        
+ [44] DelayedMatrixStats_1.34.0
+ [45] codetools_0.2-20         
+ [46] DelayedArray_0.38.2      
+ [47] ggforce_0.5.0            
+ [48] DOSE_4.6.0               
+ [49] tidyselect_1.2.1         
+ [50] aplot_0.3.2              
+ [51] farver_2.1.2             
+ [52] BiocFileCache_3.2.0      
+ [53] jsonlite_2.1.0           
+ [54] progressr_1.0.0          
+ [55] ggridges_0.5.7           
+ [56] iterators_1.0.14         
+ [57] systemfonts_1.3.2        
+ [58] foreach_1.5.2            
+ [59] tools_4.6.1              
+ [60] ggnewscale_0.5.2         
+ [61] ragg_1.5.2               
+ [62] treeio_1.36.1            
+ [63] ica_1.0-3                
+ [64] Rcpp_1.1.2               
+ [65] glue_1.8.1               
+ [66] gridExtra_2.3.1          
+ [67] SparseArray_1.12.3       
+ [68] qvalue_2.44.0            
+ [69] HDF5Array_1.40.0         
+ [70] gypsum_1.8.0             
+ [71] withr_3.0.3              
+ [72] BiocManager_1.30.27      
+ [73] fastmap_1.2.0            
+ [74] rhdf5filters_1.24.1      
+ [75] callr_3.8.0              
+ [76] digest_0.6.39            
+ [77] R6_2.6.1                 
+ [78] gridGraphics_0.5-1       
+ [79] textshaping_1.0.5        
+ [80] scattermore_1.2          
+ [81] GO.db_3.23.1             
+ [82] dichromat_2.0-1          
+ [83] RSQLite_3.53.3           
+ [84] h5mread_1.4.1            
+ [85] utf8_1.2.6               
+ [86] tidyr_1.3.2              
+ [87] data.table_1.18.6.1      
+ [88] fontLiberation_0.1.0     
+ [89] pls_2.9-0                
+ [90] htmlwidgets_1.6.4        
+ [91] httr_1.4.9               
+ [92] S4Arrays_1.12.1          
+ [93] scatterpie_0.2.6         
+ [94] uwot_0.2.5               
+ [95] pkgconfig_2.0.3          
+ [96] gtable_0.3.6             
+ [97] blob_1.3.0               
+ [98] S7_1.0.1                 
+ [99] XVector_0.52.0           
+[100] htmltools_0.5.9          
+[101] fontBitstreamVera_0.1.1  
+[102] dotCall64_1.2            
+[103] scales_1.4.0             
+[104] alabaster.matrix_1.12.0  
+[105] png_0.1-9                
+[106] ggfun_0.2.2              
+[107] rstudioapi_0.19.0        
+[108] reshape2_1.4.5           
+[109] nlme_3.1-169             
+[110] curl_8.0.0               
+[111] cachem_1.1.0             
+[112] rhdf5_2.56.1             
+[113] stringr_1.6.0            
+[114] BiocVersion_3.23.1       
+[115] KernSmooth_2.23-26       
+[116] parallel_4.6.1           
+[117] pillar_1.11.1            
+[118] grid_4.6.1               
+[119] alabaster.schemas_1.12.0 
+[120] vctrs_0.7.4              
+[121] RANN_2.6.3               
+[122] tidydr_0.0.7             
+[123] dbplyr_2.6.0             
+[124] beachmat_2.28.0          
+[125] cluster_2.1.8.2          
+[126] cli_3.6.6                
+[127] compiler_4.6.1           
+[128] rlang_1.3.0              
+[129] crayon_1.5.3             
+[130] future.apply_1.20.2      
+[131] labeling_0.4.3           
+[132] plyr_1.8.9               
+[133] fs_2.1.0                 
+[134] ggiraph_0.9.6            
+[135] stringi_1.8.9            
+[136] alabaster.se_1.12.0      
+[137] Biostrings_2.80.2        
+[138] lazyeval_0.2.3           
+[139] fontquiver_0.2.1         
+[140] GOSemSim_2.38.3          
+[141] Matrix_1.7-6             
+[142] ExperimentHub_3.2.2      
+[143] RcppHNSW_0.7.0           
+[144] sparseMatrixStats_1.24.0 
+[145] bit64_4.8.6              
+[146] Rhdf5lib_2.0.0           
+[147] statmod_1.5.2            
+[148] KEGGREST_1.52.2          
+[149] alabaster.ranges_1.12.0  
+[150] AnnotationHub_4.2.2      
+[151] igraph_2.3.4             
+[152] memoise_2.0.1            
+[153] ggtree_4.2.0             
+[154] bit_4.6.0                
+[155] gson_0.2.2               
+[156] ape_5.8-1                
